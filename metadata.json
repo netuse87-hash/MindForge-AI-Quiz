@@ -1,0 +1,5 @@
+{
+  "name": "MindForge AI Quiz",
+  "description": "An intelligent quiz generator that creates custom quizzes on any topic, tracks your performance, and helps you master your weak areas through adaptive practice sessions.",
+  "requestFramePermissions": []
+}
